@@ -42,10 +42,46 @@ Casual Tournaments should be sized between 64 and 128
 | 6 | 85 CS + HDP + 19 QP | 75 CS + HDP + 16 QP |
 | 7 | | 100 CS + 2 HDP + 25 QP |
 
-#### Example Casual/Core Pool ####
+#### Current and Sample Pools ####
 
 <details>
-<summary><strong>Pool</strong></summary>
+<summary><strong>Current Pool</strong></summary>
+
+| Level | Tier | Details |
+| :-----: | :-----: | :-----: |
+| Entry | Iron | VE Limit 7 |
+| Entry | Bronze | VE Limit 7 |
+| Entry | Silver | VE Limit 5 |
+| Entry | Gold | VE Limit 5 |
+| Entry | Diamond | VE Limit 3 |
+| Entry | Open | VE Limit 3 |
+| Entry | Iron | Live |
+| Entry | Bronze | Live |
+| Entry | Silver | Live |
+| Entry | Gold | Live |
+| Entry | Diamond | Live |
+| Entry | Open | Live |
+| Entry/Intermediate | Iron | Dank |
+| Entry/Intermediate | Iron | Heart |
+| Entry/Intermediate | Bronze | Heart |
+| Entry/Intermediate | Silver | Heart |
+| Entry/Intermediate | Gold | Heart |
+| Entry/Intermediate | Diamond | Heart |
+| Entry/Intermediate | Open | Heart |
+| Entry/Intermediate | Bronze Era / Low Bronze | Era, VE Limit 12 |
+| Entry/Intermediate | Silver Era / Low Silver | Era, VE Limit 10 |
+| Entry/Intermediate | Gold Era / Low Gold | Era, VE Limit 18 |
+| Entry/Intermediate | Diamond Era / Low Diamond | Era, VE Limit 7 |
+| Intermediate | Bronze | Slots 0/0/0/0/12/14 |
+| Intermediate | Silver | Slots 0/0/0/10/9/7 |
+| Intermediate | Gold | Slots 0/0/9/7/6/4 |
+| Intermediate | Diamond | Slots 0/7/6/5/4/4 |
+| Intermediate | Open | Slots 5/5/5/4/4/3 |
+
+</details>
+
+<details>
+<summary><strong>Sample Pool</strong></summary>
 
 | Level | Tier | Details |
 | :-----: | :-----: | :-----: |
