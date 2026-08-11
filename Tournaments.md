@@ -144,16 +144,17 @@ Competitive Tournaments should be sized between 32 and 64
 
 | Rounds Won | 32-Man | 64-Man |
 | :-: | :-: | :-: |
-| 1 | 2 packs + 1 PTCS | 2 packs + 1 PTCS |
-| 2 | 10 CS + HSP + 3 PTCS | 10 CS + HSP + 3 PTCS |
-| 3 | 20 CS + 2 HSP + 6 PTCS | 20 CS + 2 HSP + 6 PTCS |
-| 4 | 45 CS + HGP + 10 PTCS | 35 CS + HGP + 10 PTCS |
-| 5 | 80 CS + 2 HGP + 21 PTCS | 70 CS + 2 HGP + 16 PTCS |
-| 6 | | 90 CS + HDP + 28 PTCS |
+| 1 | 2 packs + 1 QP | 2 packs + 1 QP |
+| 2 | 10 CS + HSP + 3 QP | 10 CS + HSP + 3 QP |
+| 3 | 20 CS + 2 HSP + 6 QP | 20 CS + 2 HSP + 6 QP |
+| 4 | 45 CS + HGP + 10 QP | 35 CS + HGP + 10 QP |
+| 5 | 80 CS + 2 HGP + 21 QP | 70 CS + 2 HGP + 16 QP |
+| 6 | | 90 CS + HDP + 28 QP |
 
 #### Example Competitive Pool ####
 
 <details>
+
 <summary><strong>Example Competitive Pool</strong></summary>
 
 | Level | Tier | Details |
@@ -181,3 +182,59 @@ Competitive Tournaments should be sized between 32 and 64
 #### Frequent/Dynamic Changes ####
 
 This pool of tournaments should undergo frequent changes, both within tournaments and to the pool overall. Existing tournaments should see changes to card pools, Cap/Slot numbers and/or Run Environments (Year/Park) efvery 1-2 months. Tournaments should be added/removed every 2-3 months. This periodization should create a dynamic environment that stays fresh by providing a consistently changing pool of tournaments, but still allows for moderate lived submetas to build around tournaments.
+
+## Core/Casual Weekly Tournaments ##
+
+### Casual/Core Design ###
+
+Weeklies should be a step up from the Daily Tournaments, The Core/Casual and Competitive paths should still exist, but Core Weekles should be more complex than the basic Entry Level Core tournamets. In general we should expect VE caps to increase and Year and/or ball park run environments to be present, even on the extreme end of Run Environments.
+
+These tournaments should provide some limited challenge to building to stretch players comfort level a bit, but not overwhelm a less experienced tournament player. VE Caps provide a potential lever here (as well as limiting SE/LE cards). Like the daily core/casual tournaments, card cuts should be broad/deep - designed to open up room for different cards rather than forcing players to build around limited card pool options.
+
+### Weekly Core/Casual Sizing ###
+
+256
+
+### Core/Casual Weekly Rewards ###
+
+| Rounds won | 256 |
+| :-: | :-: |
+| 1 | 2 packs + 1 QP |
+| 2 | 15 CS + HSP + 2 QP |
+| 3 | 30 CS + 2 HSP + 4 QP |
+| 4 | 60 CS + 2HGP + 7 QP |
+| 5 | 120CS + 3 HGP + 11 QP |
+| 6 | 240CS + HDP + 16 QP |
+| 7 | 325 CS + 3HDP + 22 QP |
+| 8 | 500 CS + 4 HDP + 35 QP |
+
+### Weekly Core/Casual Changes ###
+
+These core formats should remain relatively static, with the evolving card pool changing the face of the tournaments. Formats may be added/removed as the card pool expands/changes (Live+, for example).
+
+## Competitive Weekly Tournaments ##
+
+### Competitive Weekly Design ###
+
+This is for the real sickos. Tight card cuts with rough options, caps with difficult floors, both. These should be a challenge to build. 1-2 specific cards could run a format. Extreme run environments - park, year or both are welcome.
+
+And double them up - these fire twice a week, but they have an A/B configuration that change up the format JUST enough to be interesting.
+
+### Competitive Weekly Sizing ###
+
+128
+
+### Competetive Weekly Rewards ###
+
+| Rounds won | 128 |
+| 1 | 2 packs + 1 QP |
+| 2 | 15 CS + 2 HSP + 3 QP |
+| 3 | 30 CS + 2 HGP + 6 QP |
+| 4 | 60 CS + 3 HGP + 10 QP |
+| 5 | 120 CS + 1 HDP + 15 QP |
+| 6 | 275 CS + 2 HDP + 21 QP |
+| 7 | 400 CS + 3 HDP + 35 QP |
+
+### Competitive Weekly Changes ###
+
+Competitive Weeklies should change on a semi-frequent basis, for something like a cap circuit, monthly changes provide a consistent, novel challenge. Other formats could stick around longer, but 2-3 months  is the max target lifespan.
